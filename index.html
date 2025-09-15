@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nossa Jornada: Pai Rico, Pai Pobre na Prática</title>
+    <title>Pai Rico, Pai Pobre: Plano de Ação para Provedores</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,235 +40,174 @@
     <!-- 
     Palette Name: Energetic & Playful (#FF6B6B, #FFD166, #06D6A0, #118AB2, #073B4C)
     Narrative Plan: 
-    1. Acknowledge the user's personal journey and the impact of the book.
-    2. Showcase "Before vs. After" mindset shift with concrete examples.
-    3. Apply the Asset/Liability concept directly to their ISP business with a visual.
-    4. Detail the transition from Employee to Business Owner (E to D quadrant).
-    5. Highlight the new perspective on "Good Debt" and "Bad Debt" in practice.
-    6. Emphasize "Working to Learn" and what skills were acquired/are being acquired.
-    7. Future Action Plan with specific, actionable steps and future goals.
+    1. Hook: Introduce the core principle "The rich don't work for money".
+    2. Practical Application: Distinguish between working IN the business vs. ON the business.
+    3. Core Principles: A practical "Assets vs. Liabilities" section with concrete ISP examples.
+    4. Business and Personal Finance: Apply the book's concepts to both business and personal finance.
+    5. Actionable Steps: Translate abstract ideas into a clear, numbered plan.
+    6. Tax Strategy: Include the power of companies and strategic tax planning.
+    7. Work to Learn: Focus on skills and personal development.
+    8. Future Vision: A concluding section on future goals (automation, personal assets).
     Visualization Choices:
-    - Before & After Mindset: Goal: Compare -> HTML Cards -> Justification: Simple, clear comparison without complex charts. (NO SVG/Mermaid).
-    - Assets vs Liabilities: Goal: Inform/Compare -> Donut Chart (Chart.js) & HTML Lists -> Justification: Donut shows proportion, lists organize examples clearly. (NO SVG/Mermaid).
-    - My Cashflow Quadrant: Goal: Organize -> 2x2 HTML/CSS Grid -> Justification: Direct, non-SVG representation of the diagram. (NO SVG/Mermaid).
-    - The Rat Race: Goal: Organize/Explain -> HTML/CSS Box Flow -> Justification: Visual representation of the cycle using native elements. (NO SVG/Mermaid).
-    - Good vs. Bad Debt: Goal: Compare -> HTML Cards -> Justification: Simple, clear comparison. (NO SVG/Mermaid).
-    - Work to Learn Skills: Goal: Organize -> HTML Cards -> Justification: Simple, effective way to list and describe key skills. (NO SVG/Mermaid).
-    - My Progress: Goal: Change -> Bar Chart (Chart.js) -> Justification: Perfect for comparing before and after values of key metrics. (NO SVG/Mermaid).
-    - Future Goals: Goal: Organize -> Styled HTML Ordered List (Timeline) -> Justification: Best non-SVG method for showing sequential steps. (NO SVG/Mermaid).
+    - Ativos vs. Passivos: Goal: Inform/Compare -> Donut Chart (Chart.js) & HTML Lists -> Justification: Donut shows proportion, lists organize examples clearly. (NO SVG/Mermaid).
+    - Foco Estratégico: Goal: Compare -> Radar Chart (Chart.js) -> Justification: Excellent for comparing multiple variables in a profile. (NO SVG/Mermaid).
+    - Aprendizagem Prática: Goal: Organize -> HTML Cards -> Justification: Simple, effective way to list and describe key skills. (NO SVG/Mermaid).
+    - Plano de Ação: Goal: Organize -> Styled HTML Ordered List (Timeline) -> Justification: Best non-SVG method for showing sequential steps. (NO SVG/Mermaid).
     Confirmation: NEITHER Mermaid JS NOR SVG were used anywhere in this output. All visuals are pure HTML/CSS or Chart.js on Canvas.
     -->
 
     <div class="container mx-auto p-6 md:p-12 max-w-5xl">
 
         <header class="text-center mb-16 animate-fade-in">
-            <h1 class="text-5xl md:text-6xl font-black text-[#073B4C] mb-4 drop-shadow-md">Nossa Jornada: Pai Rico, Pai Pobre na Prática</h1>
-            <p class="text-xl md:text-2xl text-[#118AB2]">Transformando nosso provedor de internet e nossa vida com a mentalidade de um líder-investidor.</p>
+            <h1 class="text-5xl md:text-6xl font-black text-[#073B4C] mb-4 drop-shadow-md">Pai Rico, Pai Pobre: Plano de Ação para Provedores</h1>
+            <p class="text-xl md:text-2xl text-[#118AB2]">Aplicando os conceitos do livro na nossa empresa e na nossa vida pessoal.</p>
         </header>
 
         <main class="space-y-16">
 
-            <section id="before-after" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in">
-                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Onde Estamos e Para Onde Queremos Chegar</h2>
-                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Esta é a nossa história. O livro nos deu uma nova lente para enxergar o negócio, de reativo a proativo, e um plano para o futuro.</p>
+            <section id="principio-1" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in">
+                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Princípio 1: Os Ricos Não Trabalham Pelo Dinheiro</h2>
+                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Como empresário, nossa meta não é trabalhar mais horas, mas sim fazer o dinheiro trabalhar para nós. Isso exige uma mudança de mentalidade fundamental.</p>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
                     <div class="border-4 border-[#FF6B6B] rounded-xl p-8 text-center shadow-lg">
-                        <h3 class="text-3xl font-bold text-[#FF6B6B] mb-5">Mentalidade Atual</h3>
-                        <p class="text-6xl mb-5">🤷</p>
+                        <h3 class="text-3xl font-bold text-[#FF6B6B] mb-5">Trabalhando Dentro da Empresa</h3>
+                        <p class="text-6xl mb-5">👨‍🔧</p>
                         <ul class="text-left space-y-3 text-lg">
-                            <li class="flex items-start"><span class="text-[#FF6B6B] mr-2 font-black">●</span> Foco em resolver problemas diários (apagar incêndios).</li>
-                            <li class="flex items-start"><span class="text-[#FF6B6B] mr-2 font-black">●</span> Visão de curto prazo: "como vamos pagar as contas deste mês?".</li>
-                            <li class="flex items-start"><span class="text-[#FF6B6B] mr-2 font-black">●</span> Medo de investir em infraestrutura por ser "muito caro".</li>
-                            <li class="flex items-start"><span class="text-[#FF6B6B] mr-2 font-black">●</span> Sentimento de que a empresa depende 100% de nós.</li>
+                            <li class="flex items-start"><span class="text-[#FF6B6B] mr-2 font-black">●</span> Foco em tarefas operacionais diárias (instalações, consertos).</li>
+                            <li class="flex items-start"><span class="text-[#FF6B6B] mr-2 font-black">●</span> Somos o motor que faz o negócio funcionar.</li>
+                            <li class="flex items-start"><span class="text-[#FF6B6B] mr-2 font-black">●</span> A empresa não cresce se dependermos da nossa presença.</li>
                         </ul>
                     </div>
                     <div class="border-4 border-[#06D6A0] rounded-xl p-8 text-center shadow-lg">
-                        <h3 class="text-3xl font-bold text-[#06D6A0] mb-5">Nossa Meta</h3>
-                        <p class="text-6xl mb-5">✅</p>
+                        <h3 class="text-3xl font-bold text-[#06D6A0] mb-5">Trabalhando na Estratégia da Empresa</h3>
+                        <p class="text-6xl mb-5">📈</p>
                         <ul class="text-left space-y-3 text-lg">
-                             <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Foco em construir processos e sistemas eficientes.</li>
-                             <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Visão de longo prazo: "como construir ativos para a próxima década?".</li>
-                             <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Investimento estratégico em ativos para gerar renda.</li>
-                             <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Capacitar a equipe para delegar e permitir que a empresa cresça.</li>
+                             <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Foco em sistemas e processos que funcionem sem nós.</li>
+                             <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Construímos ativos que geram receita passiva.</li>
+                             <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> A empresa se torna uma máquina de gerar valor, não apenas renda.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <section id="assets" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 0.2s;">
-                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Ativos vs. Passivos no Nosso Provedor</h2>
-                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Nossa meta é mudar o foco de apenas "ter receita" para "construir ativos que geram receita". Essa é a chave para sair da "corrida dos ratos".</p>
+            <section id="principio-2" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 0.2s;">
+                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Princípio 2: Ativos vs. Passivos</h2>
+                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Ativos colocam dinheiro no bolso. Passivos tiram dinheiro do bolso. Nosso objetivo é aumentar nossos ativos e diminuir nossos passivos.</p>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
                     <div>
                         <div class="chart-container h-64 md:h-80">
                             <canvas id="assetsLiabilitiesChart"></canvas>
                         </div>
-                         <p class="text-center text-sm text-gray-500 mt-4">Nossos futuros investimentos vão focar em ampliar a base de ativos do negócio.</p>
+                         <p class="text-center text-sm text-gray-500 mt-4">Nossa meta é que a proporção de ativos continue a crescer.</p>
                     </div>
                     <div>
                         <div class="mb-8">
-                            <h4 class="font-bold text-2xl text-[#06D6A0] mb-3">Nossos Ativos Hoje</h4>
-                            <p class="text-base text-gray-600 mb-4">Itens que geram receita para o nosso negócio.</p>
+                            <h4 class="font-bold text-2xl text-[#06D6A0] mb-3">Ativos na Prática</h4>
                             <ul class="space-y-2 text-lg">
-                                <li class="bg-green-50 p-3 rounded-md">📡 Rede de Fibra Óptica (nossas rotas já construídas)</li>
-                                <li class="bg-green-50 p-3 rounded-md">👥 Base de Clientes (nossa principal fonte de receita recorrente)</li>
-                                <li class="bg-green-50 p-3 rounded-md">💻 Servidores e Infraestrutura Core (que usamos para serviços de valor agregado)</li>
-                                <li class="bg-green-50 p-3 rounded-md">®️ Marca e Reputação no Mercado (nos permite cobrar mais e reter clientes)</li>
+                                <li class="bg-green-50 p-3 rounded-md">📡 Rota de Fibra Óptica Instalada e com Clientes Ativos.</li>
+                                <li class="bg-green-50 p-3 rounded-md">👥 Clientes Recorrentes com Satisfação Elevada.</li>
+                                <li class="bg-green-50 p-3 rounded-md">⭐ Reputação da Marca (nosso maior ativo intangível).</li>
                             </ul>
+                            <p class="text-base text-gray-600 mt-4">Nossa meta é **garantir a qualidade** para que os clientes continuem fiéis, mantendo a recorrência. </p>
                         </div>
                         <div>
-                            <h4 class="font-bold text-2xl text-[#FF6B6B] mb-3">Passivos que Queremos Reduzir</h4>
-                             <p class="text-base text-gray-600 mb-4">Itens que consomem dinheiro do nosso negócio e da nossa vida pessoal.</p>
+                            <h4 class="font-bold text-2xl text-[#FF6B6B] mb-3">Passivos na Prática</h4>
                             <ul class="space-y-2 text-lg">
-                                <li class="bg-red-50 p-3 rounded-md">🚗 Veículos de Equipe com Alto Custo de Manutenção</li>
-                                <li class="bg-red-50 p-3 rounded-md">🔌 Estoque Excessivo de Equipamentos</li>
-                                <li class="bg-red-50 p-3 rounded-md">🏢 Aluguéis e despesas de escritório desnecessárias</li>
-                                <li class="bg-red-50 p-3 rounded-md">💸 Dívidas pessoais com juros altos (ex: cartão de crédito)</li>
+                                <li class="bg-red-50 p-3 rounded-md">💸 Dívidas com juros altos.</li>
+                                <li class="bg-red-50 p-3 rounded-md">🔌 Produtos em estoque mal aproveitados.</li>
+                                <li class="bg-red-50 p-3 rounded-md">👥 Funcionários em excesso ou com baixa produtividade.</li>
+                                <li class="bg-red-50 p-3 rounded-md">🚗 Custos altos de manutenção de carros.</li>
                             </ul>
+                            <p class="text-base text-gray-600 mt-4">Nossa meta é **ter cuidado** para evitar que esses gastos nos prendam na "corrida dos ratos".</p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <section id="quadrant" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 0.4s;">
-                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Nosso Movimento no Quadrante do Fluxo de Caixa</h2>
-                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">O nosso maior desafio é sair da mentalidade de "empregado" do nosso próprio provedor para construir um sistema que trabalhe para nós. </p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-center text-lg font-semibold">
-                    <div class="bg-[#FFD166]/20 p-8 rounded-xl shadow">
-                        <span class="text-4xl font-black text-[#FFD166]">E</span>
-                        <p class="mt-3 text-[#073B4C]">Empregado</p>
-                        <p class="text-base font-normal text-gray-600 mt-2">Nós éramos o técnico, o vendedor, o financeiro. Nosso trabalho diário era resolver tudo. </p>
+            <section id="principio-3" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 0.4s;">
+                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Princípio 3: Cuidar do Nosso Próprio Negócio</h2>
+                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Em vez de focar no que os outros fazem, a meta é estar atento ao mercado e às melhorias que podemos trazer à nossa empresa.</p>
+                <div class="flex flex-col items-center">
+                    <div class="chart-container h-80">
+                        <canvas id="riskChart"></canvas>
                     </div>
-                    <div class="bg-[#118AB2]/20 p-8 rounded-xl shadow">
-                        <span class="text-4xl font-black text-[#118AB2]">A</span>
-                        <p class="mt-3 text-[#073B4C]">Autônomo</p>
-                        <p class="text-base font-normal text-gray-600 mt-2">Queremos parar de pensar em "salário" e começar a pensar em "lucro".</p>
-                    </div>
-                    <div class="bg-[#FF6B6B]/20 p-8 rounded-xl shadow">
-                        <span class="text-4xl font-black text-[#FF6B6B]">D</span>
-                        <p class="mt-3 text-[#073B4C]">Dono de Negócio</p>
-                        <p class="text-base font-normal text-gray-600 mt-2">Nosso foco é criar processos e liderar nossa equipe para que o provedor funcione com excelência sem que precisemos estar em campo. </p>
-                    </div>
-                    <div class="bg-[#06D6A0]/20 p-8 rounded-xl shadow">
-                        <span class="text-4xl font-black text-[#06D6A0]">I</span>
-                        <p class="text-base font-normal text-gray-600 mt-2">Queremos que o lucro da empresa seja investido em novos ativos (I) para gerar ainda mais receita. </p>
-                    </div>
-                </div>
-                 <div class="text-center mt-12">
-                    <p class="text-2xl font-bold text-[#073B4C]">Nossa Meta na Prática:</p>
-                    <p class="text-lg text-gray-600 mt-3">Nosso plano é delegar o atendimento técnico e financeiro. Assim, a equipe gerencia a operação enquanto nós nos dedicamos à expansão e à estratégia do negócio.</p>
-                </div>
-            </section>
-
-            <section id="rat-race" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 0.6s;">
-                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">A Corrida dos Ratos: O Ciclo que Vamos Deixar</h2>
-                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Vamos deixar o ciclo de trabalhar para pagar contas e focar em aprender a gerenciar o dinheiro. O foco será na renda passiva, não apenas na renda do nosso trabalho.</p>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center text-center">
-                    <div class="flex flex-col items-center">
-                        <div class="border-2 border-gray-300 rounded-lg p-5 w-full shadow-md">
-                            <h4 class="font-bold text-xl text-[#FF6B6B] mb-2">O Ciclo que Queremos Deixar</h4>
-                            <p class="text-base text-gray-600">Recebemos o lucro e usamos para comprar passivos, como um carro novo ou equipamentos sem plano de utilização. O lucro vai e vem. </p>
-                        </div>
-                        <div class="w-1 h-8 bg-gray-400 my-3"></div>
-                        <div class="border-2 border-gray-300 rounded-lg p-5 w-full shadow-md">
-                            <h4 class="font-bold text-xl text-[#FF6B6B] mb-2">Dívidas que Não Geram Receita</h4>
-                            <p class="text-base text-gray-600">A mentalidade antiga era que a dívida era algo ruim. Não víamos o potencial de uma dívida boa. </p>
-                        </div>
-                        <div class="w-1 h-8 bg-gray-400 my-3 transform rotate-180"></div>
-                        <div class="border-2 border-gray-300 rounded-lg p-5 w-full shadow-md">
-                            <h4 class="font-bold text-xl text-[#FF6B6B] mb-2">Dependência do Negócio</h4>
-                            <p class="text-base text-gray-600">O negócio é o nosso salário, não podemos nos ausentar. </p>
-                        </div>
-                    </div>
-                     <div class="flex flex-col items-center">
-                        <div class="border-2 border-gray-300 rounded-lg p-5 w-full shadow-md">
-                            <h4 class="font-bold text-xl text-[#06D6A0] mb-2">O Ciclo que Vamos Construir</h4>
-                            <p class="text-base text-gray-600">Vamos usar parte do lucro para comprar ativos, como rotas de fibra prontas, que geram renda passiva para o provedor. </p>
-                        </div>
-                        <div class="w-1 h-8 bg-gray-400 my-3 transform rotate-180"></div>
-                        <div class="border-2 border-gray-300 rounded-lg p-5 w-full shadow-md">
-                            <h4 class="font-bold text-xl text-[#06D6A0] mb-2">A Renda Passiva</h4>
-                            <p class="text-base text-gray-600">A renda gerada pelos novos ativos vai nos permitir adquirir ainda mais ativos. </p>
-                        </div>
-                        <div class="w-1 h-8 bg-gray-400 my-3"></div>
-                        <div class="border-2 border-gray-300 rounded-lg p-5 w-full shadow-md">
-                            <h4 class="font-bold text-xl text-[#06D6A0] mb-2">Nossa Liberdade Financeira</h4>
-                            <p class="text-base text-gray-600">Com o tempo, nossa renda passiva (que não depende do nosso trabalho) vai superar nossas despesas pessoais e do negócio. </p>
-                        </div>
+                    <p class="text-center text-sm text-gray-500 mt-4">Nossa meta é fortalecer todas as áreas da empresa para nos tornarmos mais competitivos e resilientes.</p>
+                    <div class="text-center mt-12">
+                        <p class="text-2xl font-bold text-[#073B4C]">Estar atento ao mercado:</p>
+                        <p class="text-lg text-gray-600 mt-3">É nossa meta entender as melhorias que podemos trazer à nossa empresa, como novas tecnologias de fibra, automação de processos e serviços agregados (ex: telefonia e segurança).</p>
                     </div>
                 </div>
             </section>
 
-            <section id="toolkit" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 1.0s;">
-                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Nossas Ferramentas de Líder 'Pai Rico'</h2>
-                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Em vez de apenas ver números, vamos analisar dados para tomar decisões estratégicas. O gráfico abaixo mostra onde nosso foco estará nos próximos anos.</p>
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                    <div>
-                        <h3 class="text-2xl font-bold text-center text-[#118AB2] mb-4">Evolução do Nosso Foco Financeiro</h3>
-                        <p class="text-center text-gray-600 mb-4">Vamos comparar nosso foco em "apagar incêndios" com a busca por "liberdade financeira" em uma escala de 1 a 10.</p>
-                        <div class="chart-container h-80">
-                            <canvas id="kpiChart"></canvas>
-                        </div>
+            <section id="principio-4" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 0.6s;">
+                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Princípio 4: Imposto e o Poder das Empresas</h2>
+                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Os ricos não pagam impostos como os pobres. A meta é usar o poder da empresa para otimizar nossa carga tributária de forma legal.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div class="border-4 border-[#06D6A0] rounded-xl p-8 text-center shadow-lg">
+                        <h3 class="text-3xl font-bold text-[#06D6A0] mb-5">Planejamento Tributário</h3>
+                        <p class="text-6xl mb-5">⚖️</p>
+                        <ul class="text-left space-y-3 text-lg">
+                            <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Analisar e escolher o regime tributário mais vantajoso (Simples Nacional, Lucro Presumido).</li>
+                            <li class="flex items-start"><span class="text-[#06D6A0] mr-2 font-black">●</span> Fazer a gestão fiscal da empresa para que os impostos sejam pagos de forma eficiente, sem surpresas.</li>
+                        </ul>
                     </div>
-                    <div>
-                         <h3 class="text-2xl font-bold text-center text-[#118AB2] mb-4">Gerenciando Riscos Ativamente</h3>
-                        <p class="text-center text-gray-600 mb-4">Não vamos mais nos sentir sobrecarregados. Vamos ver os riscos como oportunidades gerenciáveis.</p>
-                        <div class="chart-container h-80">
-                            <canvas id="riskChart"></canvas>
-                        </div>
+                    <div class="border-4 border-[#FF6B6B] rounded-xl p-8 text-center shadow-lg">
+                        <h3 class="text-3xl font-bold text-[#FF6B6B] mb-5">O Ciclo do Pai Pobre</h3>
+                        <p class="text-6xl mb-5">💸</p>
+                        <p class="text-left text-lg text-gray-600 mb-5">Pagar impostos sobre a renda, depois gastar o que sobra e, por fim, investir o que resta (se sobrar algo).</p>
                     </div>
                 </div>
             </section>
 
-            <section id="work-to-learn" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 1.2s;">
-                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Trabalhar para Aprender: Onde Vamos Investir Nosso Tempo</h2>
-                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Vamos investir nosso tempo não em tarefas, mas em adquirir as habilidades que nos tirarão da "corrida dos ratos" e nos tornarão verdadeiros donos de negócio.</p>
+            <section id="principio-5" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 0.8s;">
+                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Princípio 5: Trabalhar para Aprender, Não Para Ganhar</h2>
+                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Em vez de focar no salário, a meta é focar nas habilidades que vamos adquirir para aumentar o valor da nossa empresa.</p>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <div class="bg-[#FFD166]/20 p-6 rounded-xl shadow-md">
-                        <h4 class="font-bold text-2xl text-[#FFD166] mb-3">Vendas e Marketing</h4>
-                        <p class="text-base text-gray-600">Vamos parar de esperar os clientes. Vamos aprender a criar funis de venda e marketing digital para atrair clientes consistentemente.</p>
+                        <h4 class="font-bold text-2xl text-[#FFD166] mb-3">Marketing Digital</h4>
+                        <p class="text-base text-gray-600">Nosso plano é estudar e implementar estratégias de marketing para atrair clientes de forma escalável e previsível.</p>
                     </div>
                     <div class="bg-[#118AB2]/20 p-6 rounded-xl shadow-md">
-                        <h4 class="font-bold text-2xl text-[#118AB2] mb-3">Liderança e Comunicação</h4>
-                        <p class="text-base text-gray-600">Vamos fazer com que nossa equipe nos veja como um líder, não apenas um chefe. Isso aumentará a produtividade e a proatividade. </p>
+                        <h4 class="font-bold text-2xl text-[#118AB2] mb-3">Gestão de Pessoas</h4>
+                        <p class="text-base text-gray-600">A meta é desenvolver nossa equipe para que ela se torne proativa e tome decisões por conta própria, liberando nosso tempo.</p>
                     </div>
                     <div class="bg-[#06D6A0]/20 p-6 rounded-xl shadow-md">
-                        <h4 class="font-bold text-2xl text-[#06D6A0] mb-3">Finanças e Investimentos</h4>
-                        <p class="text-base text-gray-600">Vamos entender de balanços, fluxo de caixa e fazer projeções. Cada decisão será baseada em dados, não em "sentimento". </p>
+                        <h4 class="font-bold text-2xl text-[#06D6A0] mb-3">Finanças Empresariais</h4>
+                        <p class="text-base text-gray-600">Vamos aprender a analisar nosso fluxo de caixa, fazer projeções e tomar decisões de investimento baseadas em dados.</p>
                     </div>
                 </div>
             </section>
 
-            <section id="action-plan" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 1.4s;">
-                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">Nosso Plano de Ação para o Futuro</h2>
-                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">O aprendizado não para. Aqui estão os próximos passos para continuar a nossa jornada rumo à liberdade financeira.</p>
+            <section id="action-plan" class="bg-white rounded-xl shadow-xl p-8 md:p-10 animate-fade-in" style="animation-delay: 1.0s;">
+                <h2 class="text-4xl font-bold text-center text-[#073B4C] mb-8">O Que Vamos Fazer a Partir de Agora</h2>
+                <p class="text-center text-lg text-gray-600 mb-10 max-w-3xl mx-auto">Nosso plano de ação para transformar nossa empresa em um verdadeiro ativo e construir nossa liberdade financeira.</p>
                 <div class="relative border-l-4 border-[#118AB2] ml-6 space-y-12 py-4">
                     <div class="absolute w-6 h-6 bg-[#118AB2] rounded-full -left-3.5 top-4 border-4 border-white"></div>
                     <div class="pl-10">
-                        <h4 class="text-2xl font-bold text-[#073B4C]">1. Automação e Escalabilidade</h4>
-                        <p class="text-lg text-gray-600">Investir em sistemas que automatizem 80% das tarefas operacionais do provedor. Nosso objetivo é que o negócio rode sem a nossa presença no dia a dia.</p>
+                        <h4 class="text-2xl font-bold text-[#073B4C]">1. Organizar o Fluxo de Caixa</h4>
+                        <p class="text-lg text-gray-600">Vamos organizar o fluxo de caixa da empresa como se fosse nossa finança pessoal: receitas, despesas, e uma meta de lucro líquido mensal. </p>
                     </div>
                     
                     <div class="absolute w-6 h-6 bg-[#118AB2] rounded-full -left-3.5 top-1/4 mt-3 border-4 border-white"></div>
                     <div class="pl-10">
-                        <h4 class="text-2xl font-bold text-[#073B4C]">2. Investimento em Ativos Pessoais</h4>
-                        <p class="text-lg text-gray-600">Usar a renda do provedor para construir um portfólio de ativos pessoais, como ações, fundos imobiliários e até outras empresas.</p>
+                        <h4 class="text-2xl font-bold text-[#073B4C]">2. Separar Lucros</h4>
+                        <p class="text-lg text-gray-600">Vamos separar uma parte do lucro para reinvestimento na empresa (novos ativos) e outra para construir nossos ativos pessoais (FIIs, ações, imóveis). </p>
                     </div>
 
                     <div class="absolute w-6 h-6 bg-[#118AB2] rounded-full -left-3.5 top-2/4 mt-4 border-4 border-white"></div>
                     <div class="pl-10">
-                        <h4 class="text-2xl font-bold text-[#073B4C]">3. Diversificação de Receita</h4>
-                        <p class="text-lg text-gray-600">Não depender apenas da banda larga. Vamos criar novos serviços como chip, canais de tv e streaming, que gerem mais ativos.</p>
+                        <h4 class="text-2xl font-bold text-[#073B4C]">3. Usar o Planejamento Tributário</h4>
+                        <p class="text-lg text-gray-600">Vamos escolher um planejamento tributário estratégico para pagar menos impostos de forma legal, maximizando o lucro para reinvestimento.</p>
                     </div>
 
                     <div class="absolute w-6 h-6 bg-[#118AB2] rounded-full -left-3.5 bottom-4 border-4 border-white"></div>
                     <div class="pl-10">
-                        <h4 class="text-2xl font-bold text-[#073B4C]">4. Mentoria e Networking</h4>
-                        <p class="text-lg text-gray-600">Vamos buscar mentores e nos conectar com líderes de outras empresas de sucesso. Compartilhar experiências e aprender com a jornada de outras pessoas.</p>
+                        <h4 class="text-2xl font-bold text-[#073B4C]">4. Expandir para Liberdade</h4>
+                        <p class="text-lg text-gray-600">Vamos expandir o provedor de forma que, no futuro, ele funcione sem que precisemos estar sempre presentes, transformando-o em um verdadeiro ativo.</p>
                     </div>
                 </div>
                  <div class="text-center mt-12">
-                     <p class="text-3xl font-black text-[#073B4C]">A mentalidade do "Pai Rico" nos deu uma meta e um plano. E nós já estamos em ação. </p>
+                     <p class="text-3xl font-black text-[#073B4C]">Nossa meta é transformar o lucro da empresa em ativos fora dela, garantindo segurança financeira mesmo se o negócio enfrentar dificuldades.</p>
                 </div>
             </section>
 
@@ -324,7 +263,7 @@
         data: {
             labels: ['Ativos (Geram Receita)', 'Passivos (Geram Custo)'],
             datasets: [{
-                label: 'Composição Atual',
+                label: 'Composição',
                 data: [70, 30],
                 backgroundColor: ['#06D6A0', '#FF6B6B'],
                 borderColor: '#FFFFFF',
@@ -336,42 +275,6 @@
             responsive: true,
             maintainAspectRatio: false,
             cutout: '70%',
-            plugins: {
-                legend: {
-                    position: 'bottom',
-                },
-                tooltip: tooltipTitleCallback.plugins.tooltip
-            }
-        }
-    });
-
-    const kpiCtx = document.getElementById('kpiChart').getContext('2d');
-    new Chart(kpiCtx, {
-        type: 'bar',
-        data: {
-            labels: ['Foco em Problemas', 'Foco em Soluções', 'Foco em Passivos', 'Foco em Ativos'],
-            datasets: [{
-                label: 'Hoje',
-                data: [9, 2, 8, 3],
-                backgroundColor: '#FF6B6B',
-                borderRadius: 4
-            },
-            {
-                label: 'Nossa Meta',
-                data: [2, 9, 3, 8],
-                backgroundColor: '#06D6A0',
-                borderRadius: 4
-            }]
-        },
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            scales: {
-                y: {
-                    beginAtZero: true,
-                    max: 10
-                }
-            },
             plugins: {
                 legend: {
                     position: 'bottom',
@@ -435,3 +338,4 @@
 
 </body>
 </html>
+
